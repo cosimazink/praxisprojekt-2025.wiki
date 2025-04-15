@@ -1,5 +1,4 @@
-# Exposé: Web-Anwendung zur täglichen Selfie-Dokumentation mit visueller
-Rückschau
+# Exposé: Web-Anwendung zur täglichen Selfie-Dokumentation mit visueller Rückschau
 
 ## Thema und Zielsetzung
 Im Rahmen dieses Praxisprojekts wird eine Web-Anwendung konzipiert und
