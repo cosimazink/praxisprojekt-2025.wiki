@@ -1,0 +1,30 @@
+# Willkommen zum Projekt-Wiki
+Willkommen im Wiki der Web-Anwendung zur täglichen Selfie-Dokumentation! Dieses Projekt verfolgt das Ziel, Nutzer:innen eine einfache und motivierende Möglichkeit zu bieten, tägliche Selfies aufzunehmen und über eine visuelle Timeline festzuhalten. Nach einer definierten Anzahl an Bildern wird automatisch eine animierte Bildsequenz erstellt, die den persönlichen Wandel über Zeit sichtbar macht. In diesem Wiki findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der technischen Umsetzung der Anwendung.
+
+## Inhalt
+1. [Übersicht des Wiki](#übersicht-des-wiki)
+2. [Miro-Board](#miro-board)
+3. [Kontakt & Support](#kontakt--support)
+
+## Übersicht des Wiki
+Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
+### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
+- [Exposé]()
+- [Concept Map]()
+- [Proof of Concepts]()
+
+### Darstellung und Design:
+- [User Interface Design]()
+
+Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier](Weekly Documentation).
+
+## Miro-Board
+Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem [Miro-Board](https://miro.com/app/board/uXjVIGOgDeY=/).
+
+## Kontakt & Support
+Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
+
+Projektleiter: Christian Noss
+[Projektseite - Christian Noss](https://cnoss.github.io/thesis/)
+Entwickler: [Cosmia Zink](https://github.com/cosimazink)
+
