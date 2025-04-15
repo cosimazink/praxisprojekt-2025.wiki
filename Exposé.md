@@ -10,9 +10,9 @@ sichtbar macht. Die Anwendung verbindet Elemente aus dem Bereich Self-Tracking
 mit motivierender visueller Rückmeldung.
 
 ## Fragestellung
-Wie kann eine Web-Anwendung gestaltet und technisch umgesetzt werden, die
+**Wie kann eine Web-Anwendung gestaltet und technisch umgesetzt werden, die
 Nutzer zur täglichen Selbstbeobachtung mittels Selfie-Check-In anregt und eine
-visuelle Rückschau ermöglicht?
+visuelle Rückschau ermöglicht?**
 
 ## Methodisches Vorgehen
 Zur Realisierung der Anwendung wird ein iteratives Vorgehen gewählt. Zunächst
