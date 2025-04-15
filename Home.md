@@ -25,6 +25,6 @@ Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem [Mir
 Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
 
 Projektleiter: Christian Noss
-[Projektseite - Christian Noss](https://cnoss.github.io/thesis/)
+[Projektseite - Christian Noss](https://cnoss.github.io/thesis/) <br>
 Entwickler: [Cosmia Zink](https://github.com/cosimazink)
 
