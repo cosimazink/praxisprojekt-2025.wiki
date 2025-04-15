@@ -10,7 +10,7 @@ Willkommen im Wiki der Web-Anwendung zur täglichen Selfie-Dokumentation! Dieses
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
 - [Exposé]()
-- [Concept Map]()
+- [Concept Map](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Concept-Map)
 - [Proof of Concepts]()
 
 ### Darstellung und Design:
