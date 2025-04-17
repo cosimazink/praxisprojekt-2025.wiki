@@ -19,4 +19,26 @@ Durch den Einsatz von Feature-Erkennung, browserabhängigem Fallback und angepas
 - Kamerazugriff scheitert ohne sichtbare Fehlermeldung
 - Kamera bleibt schwarz oder „hängt“ nach dem Start
 
+## 2. Aufnahme eines Bildes aus dem Live-Stream
+
+### Herausforderung und Lösung:
+Nach erfolgreichem Kamerazugriff muss ein Einzelbild als Selfie aufgenommen, zwischengespeichert und in der Vorschau angezeigt werden. Die Qualität soll ausreichend hoch sein, dabei aber performancefreundlich bleiben.
+Durch die Verwendung eines `<canvas>`-Elements kann der aktuelle Frame des Kamera-Feeds als Bild gespeichert werden. Dieser wird im JPEG-Format weiterverarbeitet.
+
+### Technologien:
+- `<video>` + `<canvas>` zur Bildaufnahme
+- `canvas.toDataURL("image/jpeg", 0.9)` für die Konvertierung
+- Clientseitige Komprimierung
+- Optional: `URL.createObjectURL()` für Vorschau
+
+### Erfolgskriterien:
+- Bildaufnahme dauert unter 2 Sekunden
+- Bild wird korrekt angezeigt (ohne Drehfehler)
+- Nutzer:in kann entscheiden: „verwenden“ oder „neu aufnehmen“
+
+### Fehlerkriterien:
+- Bild erscheint nicht in Vorschau
+- Dateigröße ist unnötig groß (>2 MB)
+- Bild ist unscharf oder fehlerhaft beschnitten
+
 
