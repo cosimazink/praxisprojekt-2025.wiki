@@ -82,3 +82,20 @@ Ein Fortschrittsbalken oder Ring visualisiert den aktuellen Stand.
 - Anzeige wirkt verwirrend oder überladen
 - Reagiert nicht auf neue Daten
 
+## 5. Reminder-System
+
+### Herausforderung und Lösung:
+Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerungen sollen per Mail verschickt werden.
+
+### Technologien:
+- E-Mail-Versand (z. B. SMTP, Firebase Functions)
+- Zeitsteuerung per `setInterval` oder Server-Cronjob
+
+### Erfolgskriterien:
+- Erinnerung wird zur gewählten Zeit zuverlässig gesendet
+- Nutzer kann Reminder ein-/ausschalten
+- Keine Duplikate oder Ausfälle
+
+### Fehlerkriterien:
+- E-Mail wird nicht verschickt
+- Erinnerung kommt zu früh oder zu spät
