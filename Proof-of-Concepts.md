@@ -6,7 +6,7 @@ Durch den Einsatz von Feature-Erkennung, browserabhängigem Fallback und angepas
 
 ### Technologien:
 - `navigator.mediaDevices.getUserMedia()`
-- Geräte- & Rechteprüfung mit MediaDeviceInfo
+- Geräte- & Rechteprüfung mit `MediaDeviceInfo`
 - Error-Handling für blockierte oder fehlende Kamera
 - Fallback-Strategie (z. B. Hinweis bei Safari-Mobilbeschränkungen)
 
