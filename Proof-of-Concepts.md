@@ -41,4 +41,44 @@ Durch die Verwendung eines `<canvas>`-Elements kann der aktuelle Frame des Kamer
 - Dateigröße ist unnötig groß (>2 MB)
 - Bild ist unscharf oder fehlerhaft beschnitten
 
+## 3. Timeline-Darstellung mit Miniaturbildern
+
+### Herausforderung und Lösung:
+Aufgenommene Selfies sollen in einer Timeline angezeigt werden, die chronologisch sortiert und optisch verständlich ist.
+Ein flexibles Grid oder horizontales Scroll-Element wird verwendet.
+
+### Technologien:
+- HTML/CSS Grid oder horizontaler Scrollbereich
+- JavaScript-Sortierung nach Zeitstempel
+- Lazy Loading bei großen Bildmengen
+
+### Erfolgskriterien:
+- Selfies erscheinen sofort in der richtigen Reihenfolge
+- Keine sichtbaren Verzögerungen
+
+### Fehlerkriterien:
+- Bildlücken oder falsche Reihenfolge
+- Überlastung bei vielen Bildern
+- UI überfüllt oder unübersichtlich
+
+## 4. Fortschrittsanzeige für Tages-Check-Ins
+
+### Herausforderung und Lösung:
+Nutzer:innen sollen motiviert bleiben, indem sie ihren Fortschritt sehen (z. B. „12 von 30 Tagen erfüllt“).
+Ein Fortschrittsbalken oder Ring visualisiert den aktuellen Stand.
+
+### Technologien:
+- Vanilla JS Fortschrittskomponente
+- Prozentberechnung aus gespeicherten Bildern
+- Visuelle Animationen (CSS oder JS)
+
+### Erfolgskriterien:
+- Fortschritt wird direkt nach jedem Check-In aktualisiert
+- Anzeige ist lesbar und verständlich
+- Motivation durch visuelle Rückmeldung
+
+### Fehlerkriterien:
+- Fortschritt wird falsch berechnet
+- Anzeige wirkt verwirrend oder überladen
+- Reagiert nicht auf neue Daten
 
