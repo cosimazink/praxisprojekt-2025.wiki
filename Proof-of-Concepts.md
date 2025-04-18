@@ -99,3 +99,30 @@ Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerung
 ### Fehlerkriterien:
 - E-Mail wird nicht verschickt
 - Erinnerung kommt zu früh oder zu spät
+
+## 6. Automatische Erstellung eines animierten Videos
+
+### Herausforderung und Lösung:
+Aus einer chronologischen Reihe von Selfies soll ein Video erstellt werden, das den persönlichen Wandel über Zeit visuell darstellt. Dabei muss die Reihenfolge korrekt sein, die Bilder gleichmäßig dargestellt werden und das Video ein gängiges Format (z. B. MP4) aufweisen.
+Die Erstellung erfolgt serverseitig über einen automatisierten Renderingprozess mit der Möglichkeit für Nutzer:innen, bestimmte Parameter, wie die Anzeigedauer der Bilder oder die Gesamtlänge des Videos, individuell anzupassen.
+
+### Technologien:
+- Serverseitige Videogenerierung mit FFmpeg
+- Integration über Node.js (z. B. `fluent-ffmpeg`)
+- Speicherung der Bilder auf dem Server
+- Konfigurierbare Parameter (z. B. Bilddauer)
+- Standardisierung der Auflösung und Codierung
+
+### Erfolgskriterien:
+- Alle Bilder werden in der korrekten Reihenfolge verarbeitet
+- Das Video wird fehlerfrei im MP4-Format erstellt
+- Anzeigedauer pro Bild kann vom Nutzer gewählt werden
+- Die Gesamtdauer ist konsistent, Übergänge gleichmäßig
+- Die Dateigröße bleibt im erwarteten Rahmen (z. B. < 30 MB für 30 Bilder)
+
+### Fehlerkriterien:
+- Das Video kann nicht generiert werden
+- Einzelne Bilder fehlen, erscheinen doppelt oder in falscher Reihenfolge
+- Die benutzerdefinierte Anzeigedauer wird nicht korrekt übernommen
+- Das Format ist nicht mit gängigen Browsern kompatibel
+
