@@ -128,3 +128,44 @@ Die Erstellung erfolgt serverseitig über einen automatisierten Renderingprozess
 - Die benutzerdefinierte Anzeigedauer wird nicht korrekt übernommen
 - Das Format ist nicht mit gängigen Browsern kompatibel
 
+## 7. Bereitstellung & Teilbarkeit des Videos über Link
+
+### Herausforderung und Lösung:
+Das fertig generierte Video soll nicht nur herunterladbar sein, sondern auch über einen Teil-Link abrufbar sein.
+Das Video wird in einem Cloud-Speicher abgelegt und erhält einen freigebbaren, optional zeitlich begrenzten Link.
+
+### Technologien:
+- Upload des Videos in einen Cloud-Speicher
+- Erzeugung eines signierten oder tokenbasierten Links
+
+### Erfolgskriterien:
+- Der Link führt zu einem streambaren Video im Browser
+- Das Video ist ohne Download abspielbar
+
+### Fehlerkriterien:
+- Der Link ist fehlerhaft oder verweist auf keine Datei
+- Das Video muss heruntergeladen werden, statt es zu streamen
+
+## 8. Speicherung der aufgenommenen Bilder
+
+### Herausforderung und Lösung:
+Aufgenommene Selfies müssen zuverlässig gespeichert und später für die Timeline, das Video und die Rückschau verarbeitet werden können. Dabei sollen sie dauerhaft, geordnet und sicher gespeichert werden – sowohl lokal während einer Session als auch serverseitig nach dem Upload.
+Ein Speichersystem wird implementiert, das Bilder mit Zeitstempeln und Nutzerbezug organisiert und eine spätere Verarbeitung ermöglicht.
+
+### Technologien:
+- Temporäre lokale Speicherung (z. B. `localStorage`)
+- Serverseitige Speicherung (z. B. `SQLite`)
+- Metadaten-Erfassung: Zeitstempel, Nutzer-ID, Bildname
+- Ordnerstruktur nach Nutzer/Datum (z. B. `/user123/2024-04-15.jpg`)
+
+### Erfolgskriterien:
+- Aufgenommene Bilder werden sofort lokal zwischengespeichert, auch ohne direkte Verbindung
+- Bilder werden nach erfolgreichem Check-In dauerhaft auf dem Server gespeichert
+- Die Speicherung erfolgt in korrekter Reihenfolge und ist später abrufbar
+- Die Bilddaten sind auffindbar und eindeutig zugeordnet
+
+### Fehlerkriterien:
+- Bilder gehen nach dem Reload der Seite verloren
+- Speicherung schlägt fehl ohne Rückmeldung an die Nutzer:in
+- Bilder werden falsch benannt oder doppelt gespeichert
+- Metadaten (z. B. Datum) fehlen oder sind fehlerhaft
