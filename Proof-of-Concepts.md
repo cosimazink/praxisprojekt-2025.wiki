@@ -88,8 +88,10 @@ Ein Fortschrittsbalken oder Ring visualisiert den aktuellen Stand.
 Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerungen sollen per Mail verschickt werden.
 
 ### Technologien:
-- E-Mail-Versand (z. B. SMTP, Firebase Functions)
-- Zeitsteuerung per `setInterval` oder Server-Cronjob
+- Node.js
+- Nodemailer zum E-Mail-Versand (SMTP)
+- node-cron oder ein eigener Zeitplaner mit `setInterval`
+- Datenbank-Abfrage zur Ermittlung des Selfie-Status
 
 ### Erfolgskriterien:
 - Erinnerung wird zur gewählten Zeit zuverlässig gesendet
