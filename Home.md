@@ -11,7 +11,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
 - [Exposé](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Exposé)
 - [Concept Map](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Concept-Map)
-- [Proof of Concepts]()
+- [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
 
 ### Darstellung und Design:
 - [User Interface Design]()
