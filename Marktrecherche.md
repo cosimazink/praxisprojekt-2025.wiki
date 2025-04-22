@@ -12,11 +12,14 @@
 <img width="200" alt="Bildschirmfoto 2025-04-22 um 22 31 35" src="https://github.com/user-attachments/assets/4d04b9ea-c511-43ac-8241-e2eaeef9e7ea" />
 <img width="200" alt="Bildschirmfoto 2025-04-22 um 22 31 55" src="https://github.com/user-attachments/assets/6ab72ad6-0306-4b23-bd61-0f5895f81c94" />
 
-
 ## BeReal
 - **Funktion**: tägliches Aufnehmen von Fotos (Front- und Rückkamera), werden ein Mal im Jahr zu einem Gesamtvideo zusammengefügt
 - **Besonderheiten**: Fotos mit Freunden teilbar, tägliche Erinnerungen
 - **Negative Aspekte**: Gesamtvideo nur ein Mal im Jahr verfügbar
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 33 13" src="https://github.com/user-attachments/assets/ee8a7d6c-f0c9-4306-9735-bc3b95fb2bce" />
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 33 26" src="https://github.com/user-attachments/assets/47090541-9cc2-41bb-a6e9-28cd13260a56" />
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 33 36" src="https://github.com/user-attachments/assets/122e142c-b5a2-4639-8926-afe8a72835c8" />
+
 
 ## Selfie Timelapse
 - **Funktion**: automatische Erstellung von Zeitraffer-Videos aus Selfies
