@@ -1,7 +1,10 @@
 ## 1 Second Everyday
 - **Funktion**: tägliches Aufnehmen von einsekündigen Videos, die zu einem Gesamtvideo zusammengefügt werden
 - **Besonderheiten**: Erinnerungen, verschiedene Projektarten (z. B. Freestyle, Tagebuch), Notizen hinzuzufügen
-- **Negative Aspekte**: Bezahlmodell & Einschränkungen, nicht auf Selfies spezialisiert
+- **Negative A
+<img width="458" alt="Bildschirmfoto 2025-04-22 um 22 29 03" src="https://github.com/user-attachments/assets/c05b1dfa-4e6f-479b-b56d-403cc4de6758" />
+spekte**: Bezahlmodell & Einschränkungen, nicht auf Selfies spezialisiert
+<img width="458" alt="Bildschirmfoto 2025-04-22 um 22 29 20" src="https://github.com/user-attachments/assets/ffa29f27-2b21-4932-a9c2-8d7bc89f67f2" />
 
 ## Selfie-A-Day
 - **Funktion**: Tägliches Aufnehmen von Selfies mit automatischer Erstellung von Zeitraffer-Videos
