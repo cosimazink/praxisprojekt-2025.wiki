@@ -32,3 +32,5 @@
 - **Funktion**: Online-Tool zur Erstellung von Selfie-Zeitraffer-Videos
 - **Besonderheiten**: verschiedene Videoformate, Anpassungsmöglichkeiten, Musik hinzuzufügen
 - **Negative Aspekte**: Nicht speziell auf Selfie-Tracking ausgelegt
+<img width="500" alt="Bildschirmfoto 2025-04-22 um 22 37 47" src="https://github.com/user-attachments/assets/03716a10-63a1-4e28-875b-57e0f26281d7" />
+<img width="500" alt="Bildschirmfoto 2025-04-22 um 22 37 58" src="https://github.com/user-attachments/assets/d276bc8b-9517-4730-98d4-420fd6c51998" />
