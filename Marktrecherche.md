@@ -20,11 +20,13 @@
 <img width="200" alt="Bildschirmfoto 2025-04-22 um 22 33 26" src="https://github.com/user-attachments/assets/47090541-9cc2-41bb-a6e9-28cd13260a56" />
 <img width="200" alt="Bildschirmfoto 2025-04-22 um 22 33 36" src="https://github.com/user-attachments/assets/122e142c-b5a2-4639-8926-afe8a72835c8" />
 
-
 ## Selfie Timelapse
 - **Funktion**: automatische Erstellung von Zeitraffer-Videos aus Selfies
 - **Besonderheiten**: Automatische Gesichtserkennung zur Ausrichtung der Bilder, Erinnerungsfunktion, Cloud-Synchronisation
 - **Negative Aspekte**: Bezahlmodell & Einschränkungen
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 35 02" src="https://github.com/user-attachments/assets/718c5398-e5f0-4101-bdb6-e46676e78609" />
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 35 09" src="https://github.com/user-attachments/assets/14d73622-16e2-474a-8a7a-9785e1bfa613" />
+<img width="200" alt="Bildschirmfoto 2025-04-22 um 22 35 22" src="https://github.com/user-attachments/assets/616273d3-d490-4638-b6a6-b21b59d1e6cd" />
 
 ## FlexClip
 - **Funktion**: Online-Tool zur Erstellung von Selfie-Zeitraffer-Videos
