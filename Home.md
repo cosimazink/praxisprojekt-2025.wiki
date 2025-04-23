@@ -18,7 +18,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Darstellung und Design:
 - [User Interface Design]()
 
-Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier](Weekly Documentation).
+Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier](https://github.com/cosimazink/praxisprojekt-2025/wiki/Weekly-Documentation).
 
 ## Miro-Board
 Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem [Miro-Board](https://miro.com/app/board/uXjVIGOgDeY=/).
