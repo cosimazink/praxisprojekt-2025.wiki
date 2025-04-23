@@ -13,6 +13,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [Exposé](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Exposé)
 - [Marktrecherche](https://github.com/cosimazink/praxisprojekt-2025/wiki/Marktrecherche)
 - [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
+- [User-Flows](https://github.com/cosimazink/praxisprojekt-2025/wiki/User-Flows)
 - [Weekly Documentation](https://github.com/cosimazink/praxisprojekt-2025/wiki/Weekly-Documentation)
 
 ### Darstellung und Design:
