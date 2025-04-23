@@ -2,6 +2,7 @@
 - Erstellung der [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
 - Erstellung des [Exposés](https://github.com/cosimazink/praxisprojekt-2025/wiki/Exposé)
 - [Marktrecherche](https://github.com/cosimazink/praxisprojekt-2025/wiki/Marktrecherche)
+- Erstellung des [User-Flows](https://github.com/cosimazink/praxisprojekt-2025/wiki/User-Flows)
 
 ## 1. Woche - KW 16
 - Festlegung des Themas 
