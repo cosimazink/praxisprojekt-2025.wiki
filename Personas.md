@@ -27,6 +27,8 @@ Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge 
 Elena interessiert sich für dokumentarische Selbstdarstellung. Sie führt bereits ein handschriftliches Tagebuch und sucht eine digitale Ergänzung, die ihr ermöglicht, Emotionen visuell zu dokumentieren, ohne großen Aufwand.
 
 ## Amira Halilović
+<img width="400" alt="Bildschirmfoto 24  Apr  2025, 13_20_31" src="https://github.com/user-attachments/assets/fb7dec26-c481-4d52-80c6-27d61d4eb639">
+
 - Alter: 19
 - Geschlecht: Weiblich
 - Job Titel: Auszubildende Mediengestalterin
