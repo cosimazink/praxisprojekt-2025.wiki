@@ -9,6 +9,7 @@
 - Interessen: Design, Fitness, Selbstexperimente, Podcasts
 ### Motivation:
 Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge festhalten (z. B. „Daily Habits“, Ernährung, Achtsamkeit). Ihm ist wichtig, wie sich sein Gesichtsausdruck oder seine Stimmung im Verlauf sichtbar verändert.
+![ChatGPT Image 24  Apr  2025, 13_11_31](https://github.com/user-attachments/assets/37bbe11e-1062-4067-98a7-88c3462e762f)
 
 ## Elena Thoma
 - Alter: 42
