@@ -1,4 +1,6 @@
 ## Daniel Weber
+<img width="400" alt="Bildschirmfoto 24  Apr  2025, 13_11_31" src="https://github.com/user-attachments/assets/37bbe11e-1062-4067-98a7-88c3462e762f">
+
 - Alter: 26
 - Geschlecht: Männlich
 - Job Titel: Werkstudent im Bereich UX/UI
