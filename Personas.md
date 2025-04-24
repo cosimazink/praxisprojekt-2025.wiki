@@ -13,7 +13,7 @@
 Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge festhalten (z. B. „Daily Habits“, Ernährung, Achtsamkeit). Ihm ist wichtig, wie sich sein Gesichtsausdruck oder seine Stimmung im Verlauf sichtbar verändert.
 
 ## Elena Thoma
-<img width="400" alt="Bildschirmfoto 24  Apr  2025, 13_14_17" src="https://github.com/user-attachments/assets/d9f45028-2587-4671-88ce-e3204a402133">
+<img width="300" alt="Bildschirmfoto 24  Apr  2025, 13_14_17" src="https://github.com/user-attachments/assets/d9f45028-2587-4671-88ce-e3204a402133">
 
 - Alter: 42
 - Geschlecht: Weiblich
