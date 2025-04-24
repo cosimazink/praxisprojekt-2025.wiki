@@ -21,7 +21,8 @@ Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge 
 - Familie: verheiratet, zwei Kinder
 - Interessen: Fotografie, Literatur, Familienleben, Journaling
 ### Motivation:
-Elena interessiert sich für dokumentarische Selbstdarstellung. Sie führt bereits ein handschriftliches Tagebuch und sucht eine digitale Ergänzung, die ihr ermöglicht, Emotionen visuell zu dokumentieren – ohne großen Aufwand.
+Elena interessiert sich für dokumentarische Selbstdarstellung. Sie führt bereits ein handschriftliches Tagebuch und sucht eine digitale Ergänzung, die ihr ermöglicht, Emotionen visuell zu dokumentieren, ohne großen Aufwand.
+![ChatGPT Image 24  Apr  2025, 13_14_17](https://github.com/user-attachments/assets/d9f45028-2587-4671-88ce-e3204a402133)
 
 ## Amira Halilović
 - Alter: 19
