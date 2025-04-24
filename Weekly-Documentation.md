@@ -3,6 +3,7 @@
 - Erstellung des [Exposés](https://github.com/cosimazink/praxisprojekt-2025/wiki/Exposé)
 - [Marktrecherche](https://github.com/cosimazink/praxisprojekt-2025/wiki/Marktrecherche)
 - Erstellung des [User-Flows](https://github.com/cosimazink/praxisprojekt-2025/wiki/User-Flows)
+- Erstellung der [Personas](https://github.com/cosimazink/praxisprojekt-2025/wiki/Personas)
 
 ## 1. Woche - KW 16
 - Festlegung des Themas 
