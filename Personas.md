@@ -1,0 +1,35 @@
+## Daniel Weber
+- Alter: 26
+- Geschlecht: Männlich
+- Job Titel: Werkstudent im Bereich UX/UI
+- Work Hours: 20 Stunden pro Woche + Studium
+- Ausbildung: Studium Medieninformatik (B. Sc.)
+- Standort: Köln
+- Familie: ledig, lebt in einer WG
+- Interessen: Design, Fitness, Selbstexperimente, Podcasts
+### Motivation:
+Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge festhalten (z. B. „Daily Habits“, Ernährung, Achtsamkeit). Ihm ist wichtig, wie sich sein Gesichtsausdruck oder seine Stimmung im Verlauf sichtbar verändert.
+
+## Elena Thoma
+- Alter: 42
+- Geschlecht: Weiblich
+- Job Titel: Lehrerin 
+- Work Hours: 35–40 Stunden/Woche
+- Ausbildung: Lehramtsstudium Deutsch/Englisch
+- Standort: Mainz
+- Familie: verheiratet, zwei Kinder
+- Interessen: Fotografie, Literatur, Familienleben, Journaling
+### Motivation:
+Elena interessiert sich für dokumentarische Selbstdarstellung. Sie führt bereits ein handschriftliches Tagebuch und sucht eine digitale Ergänzung, die ihr ermöglicht, Emotionen visuell zu dokumentieren – ohne großen Aufwand.
+
+## Amira Halilović
+- Alter: 19
+- Geschlecht: Weiblich
+- Job Titel: Auszubildende Mediengestalterin
+- Work Hours: 38 Stunden/Woche
+- Ausbildung: im 2. Lehrjahr
+- Standort: Hannover
+- Familie: lebt bei den Eltern
+- Interessen: Make-up, TikTok, Selfies, Styles dokumentieren
+### Motivation:
+Amira möchte ihre täglichen Looks, Make-up-Experimente und persönlichen Styles dokumentieren (nicht öffentlich, sondern als kreative Selbstentwicklung).
