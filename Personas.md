@@ -11,9 +11,10 @@
 - Interessen: Design, Fitness, Selbstexperimente, Podcasts
 ### Motivation:
 Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge festhalten (z. B. „Daily Habits“, Ernährung, Achtsamkeit). Ihm ist wichtig, wie sich sein Gesichtsausdruck oder seine Stimmung im Verlauf sichtbar verändert.
-![ChatGPT Image 24  Apr  2025, 13_11_31](https://github.com/user-attachments/assets/37bbe11e-1062-4067-98a7-88c3462e762f)
 
 ## Elena Thoma
+<img width="400" alt="Bildschirmfoto 24  Apr  2025, 13_14_17" src="https://github.com/user-attachments/assets/d9f45028-2587-4671-88ce-e3204a402133">
+
 - Alter: 42
 - Geschlecht: Weiblich
 - Job Titel: Lehrerin 
@@ -24,7 +25,6 @@ Daniel möchte seine persönliche Entwicklung während einer 100-Tage-Challenge 
 - Interessen: Fotografie, Literatur, Familienleben, Journaling
 ### Motivation:
 Elena interessiert sich für dokumentarische Selbstdarstellung. Sie führt bereits ein handschriftliches Tagebuch und sucht eine digitale Ergänzung, die ihr ermöglicht, Emotionen visuell zu dokumentieren, ohne großen Aufwand.
-![ChatGPT Image 24  Apr  2025, 13_14_17](https://github.com/user-attachments/assets/d9f45028-2587-4671-88ce-e3204a402133)
 
 ## Amira Halilović
 - Alter: 19
