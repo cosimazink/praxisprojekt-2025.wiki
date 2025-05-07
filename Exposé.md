@@ -10,9 +10,7 @@ sichtbar macht. Die Anwendung verbindet Elemente aus dem Bereich Self-Tracking
 mit motivierender visueller Rückmeldung.
 
 ## Fragestellung
-**Wie kann eine Web-Anwendung gestaltet und technisch umgesetzt werden, die
-Nutzer zur täglichen Selbstbeobachtung mittels Selfie-Check-In anregt und eine
-visuelle Rückschau ermöglicht?**
+**Welche gestalterischen und technischen Faktoren fördern die regelmäßige Nutzung einer Selfie-Tracking-Anwendung im Browser?**
 
 ## Methodisches Vorgehen
 Zur Realisierung der Anwendung wird ein iteratives Vorgehen gewählt. Zunächst
@@ -33,10 +31,3 @@ Entscheidungen.
 - Reminder-System zur Unterstützung täglicher Nutzung
 - Dokumentierte UI/UX-Gestaltungsprinzipien und Interaktionskonzepte
 - Technische und konzeptionelle Grundlage zur Erweiterung durch Backend-Funktionen im Rahmen der Bachelorarbeit
-
-## Zeitplan
-Woche 1–2 Anforderungsanalyse, UI-Konzept, Recherche <br>
-Woche 3–4 Umsetzung Kameramodul, Timeline & UI <br>
-Woche 5–6 Integration Reminder & Videoerstellung <br>
-Woche 7 Tests, Feinschliff, Optimierungen <br>
-Woche 8 Abschlussdokumentation und Projektabgabe
