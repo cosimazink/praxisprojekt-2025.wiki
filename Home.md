@@ -14,8 +14,10 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [Marktrecherche](https://github.com/cosimazink/praxisprojekt-2025/wiki/Marktrecherche)
 - [Personas](https://github.com/cosimazink/praxisprojekt-2025/wiki/Personas)
 - [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
+- [Stakeholderanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Stakeholderanalyse)
 - [User-Flows](https://github.com/cosimazink/praxisprojekt-2025/wiki/User-Flows)
 - [Weekly Documentation](https://github.com/cosimazink/praxisprojekt-2025/wiki/Weekly-Documentation)
+- [Zielbild](https://github.com/cosimazink/praxisprojekt-2025/wiki/Zielbild)
 
 ### Darstellung und Design:
 - [User Interface Design]()
