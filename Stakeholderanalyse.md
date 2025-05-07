@@ -1,4 +1,4 @@
-# Stakeholderanalyse – Pixo: Webanwendung zur Selfie-Dokumentation
+# Stakeholderanalyse: Webanwendung zur Selfie-Dokumentation
 
 | Stakeholder             | Beschreibung                                                                               | Interessen & Ziele                                                                                                   | Einfluss   |
 |-------------------------|--------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|------------|
