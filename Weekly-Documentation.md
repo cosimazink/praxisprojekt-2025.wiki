@@ -1,3 +1,8 @@
+## 4. Woche - KW 19 
+- [Meilensteine](https://github.com/cosimazink/praxisprojekt-2025/milestones) festgelegt
+- [Stakeholderanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Stakeholderanalyse) erarbeitet
+- Erstellung des [Zielbilds](https://github.com/cosimazink/praxisprojekt-2025/wiki/Zielbild) 
+
 ## 2. Woche - KW 17
 - Erstellung der [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
 - Erstellung des [Exposés](https://github.com/cosimazink/praxisprojekt-2025/wiki/Exposé)
