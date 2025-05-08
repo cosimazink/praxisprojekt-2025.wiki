@@ -9,6 +9,7 @@ Willkommen im Wiki der Web-Anwendung zur täglichen Selfie-Dokumentation! Dieses
 ## Übersicht des Wiki
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
+- [Anforderungsanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Anforderungsanalyse)
 - [Concept Map](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Concept-Map)
 - [Exposé](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Exposé)
 - [Marktrecherche](https://github.com/cosimazink/praxisprojekt-2025/wiki/Marktrecherche)
