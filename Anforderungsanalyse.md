@@ -1,6 +1,6 @@
 # Anforderungen – Webanwendung zur täglichen Selfie-Dokumentation
 
-## 1. Funktionale Anforderungen
+## Funktionale Anforderungen
 
 | Nr.  | Anforderung                                                                                      | Stakeholder                    |
 |------|--------------------------------------------------------------------------------------------------|--------------------------------|
@@ -14,7 +14,7 @@
 
 ---
 
-## 2. Nicht-funktionale Anforderungen
+## Nicht-funktionale Anforderungen
 
 | Nr.  | Anforderung                                                                                               | Begründung / Ziel                                                                                   |
 |------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
