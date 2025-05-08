@@ -2,6 +2,8 @@
 - [Meilensteine](https://github.com/cosimazink/praxisprojekt-2025/milestones) festgelegt
 - [Stakeholderanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Stakeholderanalyse) erarbeitet
 - Erstellung des [Zielbilds](https://github.com/cosimazink/praxisprojekt-2025/wiki/Zielbild) 
+- [Anforderungsanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Anforderungsanalyse) erstellt
+- [ADRs](https://github.com/cosimazink/praxisprojekt-2025/wiki/Architecture-Decision-Records) erarbeitet
 
 ## KW 17
 - Erstellung der [Proof of Concepts](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts)
