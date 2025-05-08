@@ -7,7 +7,7 @@
 | ADR-01  | Bildspeicherung                      | Lokaler Dateispeicher, SQLite mit Pfad, Firebase Storage                |
 | ADR-02  | Videogenerierung                     | FFmpeg (Node.js), ffmpeg.wasm (Browser), externe Tools (z. B. API)      |
 | ADR-03  | Reminder-System                      | Web Push API, E-Mail mit Nodemailer, lokale Browser-Erinnerung          |
-| ADR-04  | Datenbank                            | SQLite, JSON-Datei, MongoDB                                             |
+| ADR-04  | Datenbank                            | SQLite, MongoDB                                             |
 | ADR-05  | Frontend-Technologie                 | Vanilla JavaScript, React, Vue                                          |
 | ADR-06  | Projektstruktur & Containerisierung  | Ohne Container, Docker (lokal), Docker (für Deployment)                 |
 
