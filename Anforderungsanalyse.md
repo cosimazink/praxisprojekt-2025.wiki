@@ -9,7 +9,7 @@
 | F3   | Man kann ein Video (MP4) aus den aufgenommenen Bildern automatisch generieren lassen             | Nutzer:innen                   |
 | F4   | Man kann über einen Link das generierte Video mit anderen teilen                                 | Nutzer:innen, Empfänger:innen |
 | F5   | Man erhält direktes visuelles Feedback nach der erfolgreichen Aufnahme eines Selfies             | Nutzer:innen                   |
-| F6   | Man kann tägliche Erinnerungen (Push oder E-Mail) aktivieren oder deaktivieren                   | Nutzer:innen                   |
+| F6   | Man kann tägliche Erinnerungen aktivieren oder deaktivieren                   | Nutzer:innen                   |
 | F7   | Man kann auch bei schlechter Internetverbindung Selfies lokal zwischenspeichern                  | Nutzer:innen                   |
 | F8   | Man kann die Nutzung ohne Registrierung starten (niedrige Einstiegshürde)                        | Nutzer:innen                   |
 | F9   | Man kann die Anwendung mobil und am Desktop gleichermaßen nutzen                                 | Nutzer:innen                   |
