@@ -1,3 +1,7 @@
+## KW 21
+- Erster Designentwurf
+- Recherche zu Webdesign
+
 ## KW 19 
 - [Meilensteine](https://github.com/cosimazink/praxisprojekt-2025/milestones) festgelegt
 - [Stakeholderanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Stakeholderanalyse) erarbeitet
