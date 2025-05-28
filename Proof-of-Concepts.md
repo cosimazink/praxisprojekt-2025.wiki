@@ -82,27 +82,7 @@ Ein Fortschrittsbalken oder Ring visualisiert den aktuellen Stand.
 - Anzeige wirkt verwirrend oder überladen
 - Reagiert nicht auf neue Daten
 
-## 5. Reminder-System
-
-### Herausforderung und Lösung:
-Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerungen sollen per Mail verschickt werden.
-
-### Technologien:
-- Node.js
-- Nodemailer zum E-Mail-Versand (SMTP)
-- node-cron oder ein eigener Zeitplaner mit `setInterval`
-- Datenbank-Abfrage zur Ermittlung des Selfie-Status
-
-### Erfolgskriterien:
-- Erinnerung wird zur gewählten Zeit zuverlässig gesendet
-- Nutzer kann Reminder ein-/ausschalten
-- Keine Duplikate oder Ausfälle
-
-### Fehlerkriterien:
-- E-Mail wird nicht verschickt
-- Erinnerung kommt zu früh oder zu spät
-
-## 6. Automatische Erstellung eines animierten Videos
+## 5. Automatische Erstellung eines animierten Videos
 
 ### Herausforderung und Lösung:
 Aus einer chronologischen Reihe von Selfies soll ein Video erstellt werden, das den persönlichen Wandel über Zeit visuell darstellt. Dabei muss die Reihenfolge korrekt sein, die Bilder gleichmäßig dargestellt werden und das Video ein gängiges Format (z. B. MP4) aufweisen.
@@ -128,7 +108,7 @@ Die Erstellung erfolgt serverseitig über einen automatisierten Renderingprozess
 - Die benutzerdefinierte Anzeigedauer wird nicht korrekt übernommen
 - Das Format ist nicht mit gängigen Browsern kompatibel
 
-## 7. Bereitstellung & Teilbarkeit des Videos über Link
+## 6. Bereitstellung & Teilbarkeit des Videos über Link
 
 ### Herausforderung und Lösung:
 Das fertig generierte Video soll nicht nur herunterladbar sein, sondern auch über einen Teil-Link abrufbar sein.
@@ -145,6 +125,27 @@ Das Video wird in einem Cloud-Speicher abgelegt und erhält einen freigebbaren, 
 ### Fehlerkriterien:
 - Der Link ist fehlerhaft oder verweist auf keine Datei
 - Das Video muss heruntergeladen werden, statt es zu streamen
+
+## 7. Reminder-System
+
+### Herausforderung und Lösung:
+Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerungen sollen per Mail verschickt werden.
+
+### Technologien:
+- Node.js
+- Nodemailer zum E-Mail-Versand (SMTP)
+- node-cron oder ein eigener Zeitplaner mit `setInterval`
+- Datenbank-Abfrage zur Ermittlung des Selfie-Status
+
+### Erfolgskriterien:
+- Erinnerung wird zur gewählten Zeit zuverlässig gesendet
+- Nutzer kann Reminder ein-/ausschalten
+- Keine Duplikate oder Ausfälle
+
+### Fehlerkriterien:
+- E-Mail wird nicht verschickt
+- Erinnerung kommt zu früh oder zu spät
+
 
 ## 8. Speicherung der aufgenommenen Bilder
 
