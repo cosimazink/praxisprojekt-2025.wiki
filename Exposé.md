@@ -9,7 +9,8 @@ automatisch eine animierte Bildsequenz generiert, die persönliche Entwicklung
 sichtbar macht. Die Anwendung verbindet Elemente aus dem Bereich Self-Tracking
 mit motivierender visueller Rückmeldung.
 
-## Forschungsfrage
+## Forschungsfragen
+### Primäre Forschungsfrage
 **Welche gestalterischen und technischen Faktoren können zur regelmäßigen Nutzung einer Selfie-Tracking-Anwendung im Browser beitragen, insbesondere durch die Integration einer visuellen Rückschau?**
 
 ### Sekundäre Forschungsfrage
