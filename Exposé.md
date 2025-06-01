@@ -10,7 +10,10 @@ sichtbar macht. Die Anwendung verbindet Elemente aus dem Bereich Self-Tracking
 mit motivierender visueller Rückmeldung.
 
 ## Forschungsfrage
-**Welche gestalterischen und technischen Faktoren fördern die regelmäßige Nutzung einer Selfie-Tracking-Anwendung im Browser?**
+**Welche gestalterischen und technischen Faktoren können zur regelmäßigen Nutzung einer Selfie-Tracking-Anwendung im Browser beitragen, insbesondere durch die Integration einer visuellen Rückschau?**
+
+### Sekundäre Forschungsfrage
+Inwiefern ist die Umsetzung einer Selfie-basierten Anwendung zur visuellen Selbstbeobachtung als browserbasierte Lösung technisch und konzeptionell sinnvoll?
 
 ## Methodisches Vorgehen
 Zur Realisierung der Anwendung wird ein iteratives Vorgehen gewählt. Zunächst
