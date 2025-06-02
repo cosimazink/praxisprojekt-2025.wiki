@@ -1,13 +1,9 @@
-# Exposé: Web-Anwendung zur täglichen Selfie-Dokumentation mit visueller Rückschau
+# Exposé: Konzeption, UX-orientierte Gestaltung und prototypische Umsetzung einer Selfie-basierten Webanwendung zur visuellen Selbstbeobachtung mit Rückschaufunktion
 
 ## Thema und Zielsetzung
-Im Rahmen dieses Praxisprojekts wird eine Web-Anwendung konzipiert und
-umgesetzt. Ziel der Anwendung ist es, Nutzer eine einfache Möglichkeit zu bieten,
-täglich ein Selfie aufzunehmen und über eine visuelle Timeline ihren Fortschritt zu
-verfolgen. Nach einer bestimmten Anzahl an Tagen wird aus den Bildern
-automatisch eine animierte Bildsequenz generiert, die persönliche Entwicklung
-sichtbar macht. Die Anwendung verbindet Elemente aus dem Bereich Self-Tracking
-mit motivierender visueller Rückmeldung.
+Ziel dieses Projekts ist es, zu untersuchen, wie Menschen durch eine digital unterstützte Lösung dazu befähigt werden können, ihre persönliche Entwicklung über ein Selfie-Tagebuch visuell zu dokumentieren. Dabei stehen die Fragen im Zentrum, welche gestalterischen und technischen Faktoren eine regelmäßige Nutzung fördern können und wie eine visuelle Rückschau als motivierendes Feedback fungieren kann.
+
+Die prototypische Umsetzung dient dazu, zentrale Ideen rund um visuelle Selbstbeobachtung, Motivation und nutzerzentrierte Gestaltung im digitalen Raum praktisch zu verankern. Der Schwerpunkt liegt auf der Gestaltung eines motivierenden, konfigurierbaren Recap-Videos sowie einer skalierbaren, komprimierbaren, strukturierten Bildspeicherung.
 
 ## Forschungsfragen
 ### Primäre Forschungsfrage
