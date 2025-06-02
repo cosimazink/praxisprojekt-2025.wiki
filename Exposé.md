@@ -22,9 +22,50 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Reflexion des Projekts in einer begleitenden wissenschaftlichen Arbeit
 
 ## Erwartete Ergebnisse
+- Konzeption und prototypische Umsetzung einer Selfie-basierten Weblösung
+- Strukturierte Bildspeicherung
+- Automatische Erstellung eines Videos mit frei wählbaren Parametern
+- Dokumentierte UX-Prinzipien und visuelle Gestaltungsentscheidungen
+
 - Prototyp einer interaktiven Web-Anwendung zur täglichen Selfie-Dokumentation
 - Funktionsmodul zur Browser-basierten Aufnahme, Verwaltung und Anzeige von Selfies
 - Komponente zur automatischen Erstellung animierter Bildsequenzen
 - Reminder-System zur Unterstützung täglicher Nutzung
 - Dokumentierte UI/UX-Gestaltungsprinzipien und Interaktionskonzepte
 - Technische und konzeptionelle Grundlage zur Erweiterung durch Backend-Funktionen im Rahmen der Bachelorarbeit
+
+# Zeitplan
+
+## 1. Meilenstein – Theoretisches Fundament & Projektkontext  
+**Deadline:** 07.06.2025
+
+- Literaturrecherche zu Motivation, UX, visuellem Feedback
+- Ausarbeitung der Forschungsfragen
+- Erstellung und Feinschliff des Exposés
+- Klärung des Projektziels und Abgrenzung
+
+## 2. Meilenstein – Umsetzung der Proof of Concepts & Design  
+**Deadline:** 16.06.2025
+
+- Technische Umsetzung der zentralen PoCs:
+  - Bildspeicherung
+  - Videogenerierung
+- Erste dokumentierte Architekturentscheidungen
+- Gestaltung und Ausarbeitung des Designs
+
+## 3. Meilenstein – Zusammenführung & Prototyping + Start der wissenschaftlichen Arbeit  
+**Deadline:** 30.06.2025
+
+- Integration aller PoCs in eine funktionale Webanwendung
+- Durchführung technischer Tests:
+  - Browserkompatibilität (Desktop & Mobile)
+  - Funktionstests, Fehlertests & Fallback-Strategien
+- Beginn der wissenschaftlichen Ausarbeitung
+
+## 4. Meilenstein – Feinschliff, Dokumentation & Abschluss  
+**Deadline:** 09.07.2025
+
+- Finalisierung des Prototyps
+- Usability-Feinschliff & gestalterische Optimierung
+- Vorbereitung der Abschlusspräsentation
+- Fertigstellung der wissenschaftlichen Arbeit
