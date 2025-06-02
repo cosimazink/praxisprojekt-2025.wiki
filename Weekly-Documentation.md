@@ -1,5 +1,5 @@
 ## KW 23
-- [POCs]() spezifiziert 
+- [Proof of Concepts ‐ Video‐Generierung & Speicherung der Bilder](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts-%E2%80%90-Video%E2%80%90Generierung-&-Speicherung-der-Bilder) spezifiziert 
 
 ## KW 22
 - Designentwurf Mobile Mockup
