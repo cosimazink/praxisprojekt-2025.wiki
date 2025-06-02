@@ -1,3 +1,8 @@
+## KW 22
+- Designentwurf Mobile Mockup
+- Überarbeitung der Forschungsfrage und andere Themen im [Exposé](https://github.com/cosimazink/praxisprojekt-2025/wiki/Exposé)
+- [Titel der Arbeit](https://github.com/cosimazink/praxisprojekt-2025/blob/main/README.md) umformuliert 
+
 ## KW 21
 - Erster Designentwurf
 - Recherche zu Webdesign
