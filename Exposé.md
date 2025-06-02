@@ -13,16 +13,13 @@ Die prototypische Umsetzung dient dazu, zentrale Ideen rund um visuelle Selbstbe
 Inwiefern ist die Umsetzung einer Selfie-basierten Anwendung zur visuellen Selbstbeobachtung als browserbasierte Lösung technisch und konzeptionell sinnvoll?
 
 ## Methodisches Vorgehen
-Zur Realisierung der Anwendung wird ein iteratives Vorgehen gewählt. Zunächst
-werden Anforderungen definiert und erste Entwürfe sowie UI-Konzepte erstellt.
-Parallel erfolgt eine gezielte Recherche zu technischen Möglichkeiten zur Erstellung
-animierter Bildsequenzen, insbesondere im Hinblick auf Format, Übergänge,
-Abspielgeschwindigkeit und Exportoptionen. Im Anschluss erfolgt die technische
-Umsetzung in Modulen: Kameraanbindung im Browser, Bildverwaltung,
-Timeline-Darstellung, Fortschrittsanzeige sowie automatische Generierung von
-Bildsequenzen. Die Projektdokumentation begleitet den gesamten
-Entwicklungsprozess und reflektiert technische, gestalterische und funktionale
-Entscheidungen.
+Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gliedert sich in folgende Phasen:
+- Theoretische Fundierung 
+- Erstellung erster UI-Konzepte & User Flows
+- Entwicklung von Proof of Concepts 
+- Gestaltung eines browserbasierten Prototyps
+- Implementierung konfigurierbarer Recap-Funktion
+- Reflexion des Projekts in einer begleitenden wissenschaftlichen Arbeit
 
 ## Erwartete Ergebnisse
 - Prototyp einer interaktiven Web-Anwendung zur täglichen Selfie-Dokumentation
