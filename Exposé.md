@@ -34,9 +34,9 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Dokumentierte UI/UX-Gestaltungsprinzipien und Interaktionskonzepte
 - Technische und konzeptionelle Grundlage zur Erweiterung durch Backend-Funktionen im Rahmen der Bachelorarbeit
 
-# Zeitplan
+## Zeitplan
 
-## 1. Meilenstein – Theoretisches Fundament & Projektkontext  
+### 1. Meilenstein – Theoretisches Fundament & Projektkontext  
 **Deadline:** 07.06.2025
 
 - Literaturrecherche zu Motivation, UX, visuellem Feedback
@@ -44,7 +44,7 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Erstellung und Feinschliff des Exposés
 - Klärung des Projektziels und Abgrenzung
 
-## 2. Meilenstein – Umsetzung der Proof of Concepts & Design  
+### 2. Meilenstein – Umsetzung der Proof of Concepts & Design  
 **Deadline:** 16.06.2025
 
 - Technische Umsetzung der zentralen PoCs:
@@ -53,7 +53,7 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Erste dokumentierte Architekturentscheidungen
 - Gestaltung und Ausarbeitung des Designs
 
-## 3. Meilenstein – Zusammenführung & Prototyping + Start der wissenschaftlichen Arbeit  
+### 3. Meilenstein – Zusammenführung & Prototyping + Start der wissenschaftlichen Arbeit  
 **Deadline:** 30.06.2025
 
 - Integration aller PoCs in eine funktionale Webanwendung
@@ -62,7 +62,7 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
   - Funktionstests, Fehlertests & Fallback-Strategien
 - Beginn der wissenschaftlichen Ausarbeitung
 
-## 4. Meilenstein – Feinschliff, Dokumentation & Abschluss  
+### 4. Meilenstein – Feinschliff, Dokumentation & Abschluss  
 **Deadline:** 09.07.2025
 
 - Finalisierung des Prototyps
