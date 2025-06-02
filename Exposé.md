@@ -69,3 +69,20 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Usability-Feinschliff & gestalterische Optimierung
 - Vorbereitung der Abschlusspräsentation
 - Fertigstellung der wissenschaftlichen Arbeit
+
+## Literatur
+### Motivation & Verhalten im digitalen Raum
+- **Autonome Motivation in der User Experience:** Diese Studie untersucht, wie autonome Motivation die Nutzererfahrung beeinflusst und identifiziert fünf verschiedene Motivationsprofile im Technologiekonsum. <br>
+[arXiv](https://arxiv.org/abs/2410.12991?.com)
+Design zur Unterstützung des psychologischen Wohlbefindens: Bietet 15 Heuristiken und 30 Designstrategien, um das psychologische Wohlbefinden der Nutzer in digitalen Anwendungen zu fördern, basierend auf über 30 Jahren psychologischer Forschung. <br>
+[arXiv](https://arxiv.org/abs/2109.09092?-com)
+
+### UX & Screendesign
+- **User Feedback in UI Design und UX:** Betont die Bedeutung von Nutzerfeedback im Designprozess und wie es effektiv gesammelt und integriert werden kann, um Benutzeroberflächen zu verbessern. <br>
+[Medium](https://medium.com/%40matthis.rousselle/user-feedback-in-ui-design-and-ux-459ac63557d2?.com)
+
+### Visuelles Feedback & Selbstwahrnehmung
+- **Positive Selbstwahrnehmung in sozialen Medien:** Diese Studie untersucht, wie positive psychologische Interventionen die Selbstwahrnehmung in sozialen Medien beeinflussen können. <br>
+[FOM Hochschule](https://forschung.fom.de/fileadmin/fom/forschung/iwp/Schriftenreihe/FOM-Forschung-iwp-Schriftenreihe-Band-19-Reinartz-Positive-Selbstwahrnehmung-in-sozialen-Medien-2024.pdf?.com)
+- **AI-gesteuerte Feedback-Schleifen in digitalen Technologien:** Analysiert die psychologischen Auswirkungen von Feedback-Mechanismen in digitalen Technologien auf das Verhalten und das Wohlbefinden der Nutzer. <br>
+[arXiv](https://arxiv.org/abs/2411.09706?.com)
