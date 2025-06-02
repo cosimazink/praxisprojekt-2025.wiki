@@ -17,7 +17,7 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 
 - Nur temporäre Speicherung im localStorage
 - Bildgrößenbeschränkung
-- Manuelles Reduzieren mit 'canvas.toBlob()'
+- Manuelles Reduzieren mit `canvas.toBlob()`
 
 ### Technologien
 
