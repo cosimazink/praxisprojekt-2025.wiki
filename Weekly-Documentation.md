@@ -1,3 +1,6 @@
+## KW 23
+- [POCs]() spezifiziert 
+
 ## KW 22
 - Designentwurf Mobile Mockup
 - Überarbeitung der Forschungsfrage und andere Themen im [Exposé](https://github.com/cosimazink/praxisprojekt-2025/wiki/Exposé)
