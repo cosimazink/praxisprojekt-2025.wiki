@@ -112,7 +112,7 @@ Die Erstellung erfolgt serverseitig über einen automatisierten Renderingprozess
 
 ### Herausforderung und Lösung:
 Das fertig generierte Video soll nicht nur herunterladbar sein, sondern auch über einen Teil-Link abrufbar sein.
-Das Video wird in einem Cloud-Speicher abgelegt und erhält einen freigebbaren, optional zeitlich begrenzten Link.
+Das Video erhält einen freigebbaren, optional zeitlich begrenzten Link.
 
 ### Technologien:
 - Upload des Videos in einen Cloud-Speicher
