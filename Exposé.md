@@ -72,6 +72,8 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 
 ## Literatur
 ### Motivation & Verhalten im digitalen Raum
+- **Jakob Nielsen: 10 Usability Heuristics for User Interface Design** <br>
+[10 Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) 
 - **Autonome Motivation in der User Experience:** Diese Studie untersucht, wie autonome Motivation die Nutzererfahrung beeinflusst und identifiziert fünf verschiedene Motivationsprofile im Technologiekonsum. <br>
 [arXiv](https://arxiv.org/abs/2410.12991?.com)
 - **Design zur Unterstützung des psychologischen Wohlbefindens:** Bietet 15 Heuristiken und 30 Designstrategien, um das psychologische Wohlbefinden der Nutzer in digitalen Anwendungen zu fördern, basierend auf über 30 Jahren psychologischer Forschung. <br>
