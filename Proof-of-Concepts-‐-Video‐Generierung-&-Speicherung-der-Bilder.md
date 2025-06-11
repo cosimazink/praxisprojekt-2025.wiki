@@ -28,15 +28,15 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 
 | Faktor                     | Annahme                        |
 |----------------------------|--------------------------------|
-| Bildformat                 | JPEG                           |
+| Bildformat                 | PNG                            |
 | Auflösung                  | 640 × 480 px (nach Skalierung) |
-| Komprimierung              | ca. 60 % JPEG-Qualität         |
-| Bildgröße nach Kompression | ca. 50–100 KB pro Bild         |
+| Komprimierung              | verlustfreie PNG-Kompression   |
+| Bildgröße nach Kompression | ca. 150–300 KB pro Bild        |
 | Selfies pro Nutzer/Tag     | 1                              |
 | Nutzeranzahl               | z. B. 100                      |
 | Zeitraum                   | 1 Jahr (365 Tage)              |
 
-Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine reduzierte Auflösung (z. B. 640 × 480 px) skaliert und mit moderater JPEG-Kompression (Qualität ca. 60 %) gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von ca. 75 KB pro Bild. Bei einem Bild pro Tag und Nutzer ergeben sich bei 100 aktiven Nutzern etwa 2,7 GB pro Jahr.
+Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine Auflösung von 640 × 480 Pixeln skaliert und als PNG mit verlustfreier Kompression gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von etwa 150–300 KB pro Bild. Bei einem Bild pro Tag und Nutzer entsteht bei 100 Nutzern ein jährlicher Speicherbedarf von rund 8,2 GB.
 
 ## 2. Automatische Erstellung eines Videos mit konfigurierbaren Parametern
 
