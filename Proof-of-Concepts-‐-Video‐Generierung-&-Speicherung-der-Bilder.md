@@ -24,6 +24,18 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 - Speicherung in IndexedDB oder localStorage
 - Backend-Speicherung in SQLite mit Bildpfad
 
+### Mengengerüst
+
+Faktor | Annahme -- | -- Bildformat | JPEG Auflösung | 
+640 × 480 px (nach Skalierung)
+Komprimierung | ca. 60 % JPEG-Qualität
+Bildgröße nach Kompression | ca. 50–100 KB pro Bild
+Selfies pro Nutzer/Tag | 1
+Nutzeranzahl | z. B. 100
+Zeitraum | 1 Jahr (365 Tage)
+
+
+
 ## 2. Automatische Erstellung eines Videos mit konfigurierbaren Parametern
 
 ### Beschreibung
