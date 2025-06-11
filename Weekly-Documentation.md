@@ -1,5 +1,5 @@
 ## KW 24
-- POC1 umgesetzt 
+- 1.POC umgesetzt 
 - Styleguid Mobile Mockup erstellt
 
 ## KW 23
