@@ -26,13 +26,16 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 
 ### Mengengerüst
 
-Faktor | Annahme -- | -- Bildformat | JPEG Auflösung | 
-640 × 480 px (nach Skalierung)
-Komprimierung | ca. 60 % JPEG-Qualität
-Bildgröße nach Kompression | ca. 50–100 KB pro Bild
-Selfies pro Nutzer/Tag | 1
-Nutzeranzahl | z. B. 100
-Zeitraum | 1 Jahr (365 Tage)
+| Faktor                     | Annahme                        |
+|----------------------------|--------------------------------|
+| Bildformat                 | JPEG                           |
+| Auflösung                  | 640 × 480 px (nach Skalierung) |
+| Komprimierung              | ca. 60 % JPEG-Qualität         |
+| Bildgröße nach Kompression | ca. 50–100 KB pro Bild         |
+| Selfies pro Nutzer/Tag     | 1                              |
+| Nutzeranzahl               | z. B. 100                      |
+| Zeitraum                   | 1 Jahr (365 Tage)              |
+
 
 
 
