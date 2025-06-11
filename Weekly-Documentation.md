@@ -1,6 +1,6 @@
 ## KW 24
 - 1.POC umgesetzt 
-- Styleguid Mobile Mockup erstellt
+- [Styleguid](https://github.com/cosimazink/praxisprojekt-2025/wiki/Design) Mobile Mockup erstellt
 
 ## KW 23
 - [Design](https://github.com/cosimazink/praxisprojekt-2025/wiki/Design) fertig gestellt 
