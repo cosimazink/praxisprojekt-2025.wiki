@@ -36,8 +36,7 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 | Nutzeranzahl               | z. B. 100                      |
 | Zeitraum                   | 1 Jahr (365 Tage)              |
 
-
-
+Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine reduzierte Auflösung (z. B. 640 × 480 px) skaliert und mit moderater JPEG-Kompression (Qualität ca. 60 %) gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von ca. 75 KB pro Bild. Bei einem Bild pro Tag und Nutzer ergeben sich bei 100 aktiven Nutzern etwa 2,7 GB pro Jahr.
 
 ## 2. Automatische Erstellung eines Videos mit konfigurierbaren Parametern
 
