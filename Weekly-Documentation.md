@@ -1,3 +1,6 @@
+## KW 26
+- 2.POC umgesetzt 
+
 ## KW 24
 - [Mengengerüst](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts-%E2%80%90-Video%E2%80%90Generierung-&-Speicherung-der-Bilder) erstellt
 - 1.POC umgesetzt 
