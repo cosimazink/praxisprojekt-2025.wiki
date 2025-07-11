@@ -24,19 +24,34 @@ Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und
 - Speicherung in IndexedDB oder localStorage
 - Backend-Speicherung in SQLite mit Bildpfad
 
-### Mengengerüst
+### Mengengerüst - Bilder
 
 | Faktor                     | Annahme                        |
 |----------------------------|--------------------------------|
 | Bildformat                 | PNG                            |
 | Auflösung                  | 640 × 480 px (nach Skalierung) |
 | Komprimierung              | verlustfreie PNG-Kompression   |
-| Bildgröße nach Kompression | ca. 150–300 KB pro Bild        |
+| Bildgröße nach Kompression | ca. 450-500 KB pro Bild        |
 | Selfies pro Nutzer/Tag     | 1                              |
 | Nutzeranzahl               | z. B. 100                      |
 | Zeitraum                   | 1 Jahr (365 Tage)              |
 
-Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine Auflösung von 640 × 480 Pixeln skaliert und als PNG mit verlustfreier Kompression gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von etwa 150–300 KB pro Bild. Bei einem Bild pro Tag und Nutzer entsteht bei 100 Nutzern ein jährlicher Speicherbedarf von rund 8,2 GB.
+Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine Auflösung von 640 × 480 Pixeln skaliert und als PNG mit verlustfreier Kompression gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von etwa 450-500 KB pro Bild. Bei einem Bild pro Tag und Nutzer entsteht bei 100 Nutzern ein jährlicher Speicherbedarf von rund 17,3 GB.
+
+### Mengengerüst - Videos
+
+| Faktor                     | Annahme                        |
+|----------------------------|--------------------------------|
+| Auflösung                  | 640 × 480 px (SD)              |
+| Bilddauer im Video         | 0,2 Sekunden                   |
+| Anzahl Bilder pro Video    | 30                             |
+| Musik                      | keine                          |
+| Videogröße                 | ca. 600 KB                     |
+| Videos pro Nutzer/Monat    | 1                              |
+| Nutzeranzahl               | z. B. 100                      |
+| Zeitraum                   | 1 Jahr                         |
+<br>
+Speicherbedarf: 0,7 GB Gesamtbedarf
 
 ## 2. Automatische Erstellung eines Videos mit konfigurierbaren Parametern
 
