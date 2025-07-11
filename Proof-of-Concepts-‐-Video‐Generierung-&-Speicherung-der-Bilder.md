@@ -50,8 +50,21 @@ Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine Auflösung vo
 | Videos pro Nutzer/Monat    | 1                              |
 | Nutzeranzahl               | z. B. 100                      |
 | Zeitraum                   | 1 Jahr                         |
-<br>
 Speicherbedarf: 0,7 GB Gesamtbedarf
+
+<br>
+
+| Faktor                     | Annahme                        |
+|----------------------------|--------------------------------|
+| Auflösung                  | 1920 × 1080 px (Full HD)       |
+| Bilddauer im Video         | 2 Sekunden                     |
+| Anzahl Bilder pro Video    | 30                             |
+| Musik                      | ja                             |
+| Videogröße                 | ca. 5,5 MB                     |
+| Videos pro Nutzer/Monat    | 1                              |
+| Nutzeranzahl               | z. B. 100                      |
+| Zeitraum                   | 1 Jahr                         |
+Speicherbedarf: 6,4 GB Gesamtbedarf
 
 ## 2. Automatische Erstellung eines Videos mit konfigurierbaren Parametern
 
