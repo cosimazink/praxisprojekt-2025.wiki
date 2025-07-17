@@ -9,7 +9,6 @@
 5. Die Anwendung muss Recap-Videos auf Basis der aufgenommenen Selfies generieren können.
 6. Die Anwendung muss Einstellungen zu der Erstellung des Recap-Videos anbieten (Bilddauer, Auflösung, Monat/Jahr der Selfies).
 7. Die Anwendung muss bereits erstellte Recap-Videos anzeigen und per Klick diese herunterladen.
-<br>
 8. Die Anwendung soll in den Einstellungen des Recap-Videos anbieten Musik hinzuzufügen.
 9. Die Anwendung soll beim ersten Aufruf einen Begrüßungstext anzeigen.
 10. Die Anwendung soll eine Ansicht für erstellte Selfies bereitstellen, in der Bilder vergrößert dargestellt und heruntergeladen werden können.
