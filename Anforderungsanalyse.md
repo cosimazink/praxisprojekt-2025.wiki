@@ -2,25 +2,25 @@
 
 ## Funktionale Anforderungen
 
-| Nr.  | Anforderung                                                                                      | Stakeholder                    |
-|------|--------------------------------------------------------------------------------------------------|--------------------------------|
-| F1   | Man kann täglich ein Selfie direkt im Browser aufnehmen                                          | Nutzer:innen                   |
-| F2   | Man kann eine persönliche Timeline mit allen aufgenommenen Selfies einsehen                      | Nutzer:innen                   |
-| F3   | Man kann ein Video (MP4) aus den aufgenommenen Bildern automatisch generieren lassen             | Nutzer:innen                   |
-| F4   | Man kann über einen Link das generierte Video mit anderen teilen                                 | Nutzer:innen, Empfänger:innen |
-| F5   | Man erhält direktes visuelles Feedback nach der erfolgreichen Aufnahme eines Selfies             | Nutzer:innen                   |
-| F6   | Man kann tägliche Erinnerungen aktivieren oder deaktivieren                   | Nutzer:innen                   |
-| F7   | Man kann die Anwendung mobil und am Desktop gleichermaßen nutzen                                 | Nutzer:innen                   |
-
----
+1. Die Anwendung muss es Nutzern ermöglichen, ein Selfie aufzunehmen.
+2. Die Anwendung muss erkennen, ob bereits ein Selfie für den aktuellen Tag gespeichert wurde, und die Aufnahme eines weiteren Selfies verhindern.
+3. Die Anwendung muss eine Fortschrittsanzeige basierend auf der Anzahl der im aktuellen Monat aufgenommenen Selfies darstellen.
+4. Die Anwendung muss eine Galerieansicht für Selfies anzeigen, inklusive Wochenübersicht und erweiterter Monatsansicht.
+5. Die Anwendung muss Recap-Videos auf Basis der aufgenommenen Selfies generieren können.
+6. Die Anwendung muss Einstellungen zu der Erstellung des Recap-Videos anbieten (Bilddauer, Auflösung, Monat/Jahr der Selfies).
+7. Die Anwendung muss bereits erstellte Recap-Videos anzeigen und per Klick diese herunterladen.
+<br>
+8. Die Anwendung soll in den Einstellungen des Recap-Videos anbieten Musik hinzuzufügen.
+9. Die Anwendung soll beim ersten Aufruf einen Begrüßungstext anzeigen.
+10. Die Anwendung soll eine Ansicht für erstellte Selfies bereitstellen, in der Bilder vergrößert dargestellt und heruntergeladen werden können.
+11. Die Anwendung soll einen teilbaren Link zu den erstellten Videos anzeigen.
+12. Die Anwendung soll Nutzern eine Blitz-Funktion bei der Selfie-Aufnahme ermöglichen.
 
 ## Nicht-funktionale Anforderungen
 
-| Nr.  | Anforderung                                                                                               | Begründung / Ziel                                                                                   |
-|------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| N1   | Die Anwendung soll responsiv sein                                               | Nutzung auf mobilen Geräten und durch vielfältige Nutzergruppen                                     |
-| N2   | Die Bedienung soll intuitiv und ohne technisches Vorwissen möglich sein                                   | Förderung der Regelmäßigkeit und niedrigschwelliger Zugang                                          |
-| N3   | Die Anwendung soll visuelles Feedback unmittelbar nach Aktionen liefern                                   | Motivation und Orientierung für die tägliche Nutzung                                                 |
-| N4   | Das erzeugte Video soll browserkompatibel abspielbar und performant generiert sein                        | Einfaches Teilen und problemloses Ansehen durch andere Personen                                     |
-| N5   | Die Anwendung soll ohne Installation direkt im Browser lauffähig sein                                     | Kein Setup, kein App-Zwang – direkte Nutzbarkeit als Webtool                                         |
-| N6   | Die Anwendung soll eine klare visuelle Struktur mit gut lesbarer Typografie und Bilddarstellung bieten    | Fokus auf visuelle Selbstbeobachtung, Rückschau und Motivation                                      |
+1. Die Anwendung muss visuelles Feedback unmittelbar nach Aktionen liefern.
+2. Die Fortschrittsanzeige muss auch bei verschiedenen Selfie-Anzahlen korrekt skalieren und optisch klar erkennbar sein.
+3. Die Anwendung soll Recap-Videos in unterschiedlichen Formaten ohne Verzerrung korrekt anzeigen.
+4. Die Anwendung soll barrierearmes Design verwenden z.B. klare Kontraste und lesbare Schriftgrößen.
+5. Die Bedienung soll intuitiv und ohne technisches Vorwissen möglich sein.
+6. Die Anwendung soll eine klare visuelle Struktur mit gut lesbarer Typografie und Bilddarstellung bieten
