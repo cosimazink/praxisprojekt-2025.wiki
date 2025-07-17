@@ -20,6 +20,6 @@
 1. Die Anwendung muss visuelles Feedback unmittelbar nach Aktionen liefern.
 2. Die Fortschrittsanzeige muss auch bei verschiedenen Selfie-Anzahlen korrekt skalieren und optisch klar erkennbar sein.
 3. Die Anwendung soll Recap-Videos in unterschiedlichen Formaten ohne Verzerrung korrekt anzeigen.
-4. Die Anwendung soll barrierearmes Design verwenden z.B. klare Kontraste und lesbare Schriftgrößen.
+4. Die Anwendung soll barrierearmes Design verwenden.
 5. Die Bedienung soll intuitiv und ohne technisches Vorwissen möglich sein.
 6. Die Anwendung soll eine klare visuelle Struktur mit gut lesbarer Typografie und Bilddarstellung bieten
