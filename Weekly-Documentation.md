@@ -1,3 +1,19 @@
+## KW 30
+- Wissenschaftliche Quellen rausgesucht
+- Wissenschaftliche Arbeit begonnen
+
+## KW 29
+- Funktionalitäten in Prototyp eingebunden
+- Mengenmodell überarbeitet
+- optionale Funktionalitäten angebunden (Blitzlicht, Musik im Video, Share-Link)
+
+## KW 28
+- CSS & HTML des Prototypen umgesetzt
+- Code validiert 
+
+## KW 27
+- 3.POC umgesetzt 
+
 ## KW 26
 - 2.POC umgesetzt 
 
