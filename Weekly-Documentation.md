@@ -4,7 +4,7 @@
 
 ## KW 29
 - Funktionalitäten in Prototyp eingebunden
-- Mengenmodell überarbeitet
+- [Mengenmodell](https://github.com/cosimazink/praxisprojekt-2025/wiki/Proof-of-Concepts-%E2%80%90-Video%E2%80%90Generierung-&-Speicherung-der-Bilder) überarbeitet 
 - optionale Funktionalitäten angebunden (Blitzlicht, Musik im Video, Share-Link)
 
 ## KW 28
