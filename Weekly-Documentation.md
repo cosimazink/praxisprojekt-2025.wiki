@@ -1,4 +1,6 @@
 ## KW 30
+- Finale ADRs festgelegt
+- README überarbeitet
 - Wissenschaftliche Quellen rausgesucht
 - Wissenschaftliche Arbeit begonnen
 
