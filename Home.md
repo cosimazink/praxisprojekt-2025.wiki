@@ -11,6 +11,8 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
 - [Anforderungsanalyse](https://github.com/cosimazink/praxisprojekt-2025/wiki/Anforderungsanalyse)
 - [ADRs](https://github.com/cosimazink/praxisprojekt-2025/wiki/Architecture-Decision-Records)
+- [ADRs Final](https://github.com/cosimazink/praxisprojekt-2025/wiki/Architecture-Decision-Records-%E2%80%90-Final)
+- [Benutzerdokumentation](https://github.com/cosimazink/praxisprojekt-2025/wiki/Benutzerdokumentation)
 - [Concept Map](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Concept-Map)
 - [Design](https://github.com/cosimazink/praxisprojekt-2025/wiki/Design)
 - [Exposé](https://github.com/cosimazink/praxisprojekt-pixo/wiki/Exposé)
