@@ -12,6 +12,12 @@ Die prototypische Umsetzung dient dazu, zentrale Ideen rund um visuelle Selbstbe
 ### Sekundäre Forschungsfrage
 Inwiefern ist die Umsetzung einer Selfie-basierten Anwendung zur visuellen Selbstbeobachtung als browserbasierte Lösung technisch und konzeptionell sinnvoll?
 
+Relevanz des Themas
+
+Die visuelle Selbstbeobachtung spielt in Zeiten zunehmender Digitalisierung und Selbstvermessung (Quantified Self) eine immer größere Rolle. Täglich aufgenommene Selfies können nicht nur als persönliche Erinnerung dienen, sondern auch dabei helfen, Veränderungen im eigenen Erscheinungsbild bewusst wahrzunehmen. Sei es im Hinblick auf Stimmung, Gesundheit oder Lifestyle. Besonders in der heutigen Gesellschaft, in der Bildkommunikation und Selbstdarstellung zentrale Bestandteile digitaler Identität sind, bietet eine solche Anwendung eine relevante und zeitgemäße Möglichkeit zur Selbstreflexion. <br>
+
+Darüber hinaus greift das Projekt aktuelle technologische und gesellschaftliche Entwicklungen auf: Browserbasierte Bildaufnahme, automatisierte Videoerstellung und eine UX-orientierte Gestaltung sind Aspekte, die sowohl technisch als auch medienkulturell von hoher Relevanz sind. Das Thema verbindet somit individuelle Alltagspraktiken mit innovativer Webtechnologie und bietet Potenzial für weiterführende Anwendungen in Bereichen wie Mental Health, Lifestyle Tracking oder persönlichem Storytelling.
+
 ## Methodisches Vorgehen
 Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gliedert sich in folgende Phasen:
 - Theoretische Fundierung 
