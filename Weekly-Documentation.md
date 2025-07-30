@@ -1,3 +1,7 @@
+## KW 31 
+- Feedback-Funktionalitäten in den Prototyp eingebunden 
+- Aufbau der wissenschaftlichen Arbeit festgelegt 
+
 ## KW 30
 - Finale ADRs festgelegt
 - README überarbeitet
