@@ -1,3 +1,6 @@
+## KW 32 
+- Theoretischen Hintergrund formuliert
+
 ## KW 31 
 - Feedback-Funktionalitäten in den Prototyp eingebunden 
 - Aufbau der wissenschaftlichen Arbeit festgelegt 
