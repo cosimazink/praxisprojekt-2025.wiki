@@ -23,3 +23,6 @@
 4. Die Anwendung soll barrierearmes Design verwenden.
 5. Die Bedienung soll intuitiv und ohne technisches Vorwissen möglich sein.
 6. Die Anwendung soll eine klare visuelle Struktur mit gut lesbarer Typografie und Bilddarstellung bieten
+7. Der Code muss modular, wartbar und leicht erweiterbar sein.
+8. Die Anwendung soll durch klare Dokumentation verständlich und weiterentwickelbar sein.
+
