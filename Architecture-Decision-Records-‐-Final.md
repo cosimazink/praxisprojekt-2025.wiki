@@ -17,11 +17,12 @@
 | ADR-Nr. | Thema                                | Getroffene Entscheidung                                     |
 |--------:|--------------------------------------|-------------------------------------------------------------|
 | ADR-01  | Bildspeicherung                      | Lokaler Dateispeicher in uploads/ und videos/ (lokal) / Nutzung von Supabase Storage (Deployment)   |
-| ADR-02  | Videogenerierung                     | FFmpeg über Node.js                                         |
+| ADR-02  | Videogenerierung                     | FFmpeg über Node.js (lokal und Deployment, via Docker/Build-Layer)                                         |
 | ADR-03  | Reminder-System                      | (vorerst) nicht implementiert                               |
-| ADR-04  | Datenhaltung                         | Keine klassische Datenbank – Dateisystem und Dateinamen     |
+| ADR-04  | Datenhaltung                         | Keine klassische Datenbank – Dateisystem und Dateinamen lokal, ergänzend Supabase für Deployment     |
 | ADR-05  | Frontend-Technologie                 | Vanilla JavaScript und HTML/CSS                             |
-| ADR-06  | Projektstruktur & Containerisierung  | Lokale Struktur, keine Containerisierung                    |
+| ADR-06  | Projektstruktur & Containerisierung  | Lokale Projektstruktur / Containerisierung für Deployment (Docker + Railway)                    |
+| ADR-07  | Deployment-Plattform                 | Deployment über Railway mit Umgebungsvariablen (.env) und optional Volume/Supabase Storage                    |
 
 ## ADR-01: Bildspeicherung
 
