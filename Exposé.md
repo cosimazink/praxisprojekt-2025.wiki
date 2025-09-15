@@ -7,7 +7,7 @@ Die prototypische Umsetzung dient dazu, zentrale Ideen rund um visuelle Selbstbe
 
 ## Forschungsfragen
 ### Primäre Forschungsfrage
-**Welche gestalterischen und technischen Faktoren können zur regelmäßigen Nutzung einer Selfie-Tracking-Anwendung im Browser beitragen, insbesondere durch die Integration einer visuellen Rückschau?**
+**Welche gestalterischen und technischen Faktoren können zur regelmäßigen Nutzung einer Selfie-Tracking-Anwendung im Browser beitragen?**
 
 ### Sekundäre Forschungsfrage
 Inwiefern ist die Umsetzung einer Selfie-basierten Anwendung zur visuellen Selbstbeobachtung als browserbasierte Lösung technisch und konzeptionell sinnvoll?
