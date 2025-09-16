@@ -1,7 +1,7 @@
 # Exposé: Konzeption, UX-orientierte Gestaltung und prototypische Umsetzung einer Selfie-basierten Webanwendung zur visuellen Selbstbeobachtung mit Rückschaufunktion
 
 ## Thema und Zielsetzung
-Ziel dieses Projekts ist es, zu ermitteln, wie Menschen durch eine digital unterstützte Lösung dazu befähigt werden können, ihre persönliche Entwicklung über ein Selfie-Tagebuch visuell zu dokumentieren. Dabei stehen die Fragen im Zentrum, welche gestalterischen und technischen Faktoren eine regelmäßige Nutzung fördern können und wie eine visuelle Rückschau als motivierendes Feedback fungieren kann.
+Ziel dieses Projekts ist es, zu ermitteln, wie Menschen durch eine digital unterstützte Lösung dazu befähigt werden können, ihre persönliche Entwicklung über ein Selfie-Tagebuch visuell zu dokumentieren. Dabei stehen die Fragen im Zentrum, welche gestalterischen und technischen Faktoren eine regelmäßige Nutzung fördern können.
 
 Die prototypische Umsetzung dient dazu, zentrale Ideen rund um visuelle Selbstbeobachtung, Motivation und nutzerzentrierte Gestaltung im digitalen Raum praktisch zu verankern. Der Schwerpunkt liegt auf der Gestaltung eines motivierenden, konfigurierbaren Recap-Videos sowie einer skalierbaren, komprimierbaren, strukturierten Bildspeicherung.
 
