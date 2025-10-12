@@ -1,28 +1,30 @@
-## 1. Komprimierte Speicherung der aufgenommenen Bilder
+## 1. Selfie-Erfassung, verlustfreie Bildspeicherung und dynamische Darstellung
 
 ### Beschreibung
-Die aufgenommenen Selfies sollen vor der dauerhaften Speicherung komprimiert und skaliert werden, um Speicherplatz zu sparen und die spätere Verarbeitung zu beschleunigen. Ziel ist es, eine Komponente zu integrieren, die clientseitig Bilder automatisch reduziert, ohne dabei merklich an Qualität zu verlieren. Die Komponente wird in den Selfie-Aufnahmeprozess eingebunden und speichert die optimierten Bilder lokal und optional serverseitig mit Zeitstempel und Nutzer-ID.
+Es soll eine Aufnahme- und Speicherkette entstehen, die tägliche Selfies nutzergeführt erfasst, visuell bestätigt und anschließend in einer kompakten, verlustfrei gespeicherten Form ablegt. Die Bilddarstellung passt sich dynamisch an die tatsächliche Bildschirm- bzw. Aufnahmeauflösung des Endgeräts an. Für die dauerhafte Ablage werden die Aufnahmen auf eine einheitliche Zielauflösung gebracht und mit eindeutigen Metadaten (Zeitstempel, Nutzer-ID) versehen.
 
 ### Exit-Kriterien
-- Bilder werden um mindestens 50 % reduziert
-- Qualität bleibt visuell akzeptabel (SSIM > 0.95)
-- Speicherung erfolgt lokal und mit korrektem Pfadnamen
+- Aufnahme, Vorschau und Bestätigung funktionieren durchgängig
+- Dauerhafte Ablage in einheitlicher Zielauflösung und verlustfreiem Format
+- Eindeutige Zuordnung über Dateinamen/Metadaten (Zeitstempel, Nutzer-ID)
+- Dynamische Darstellung passt sich der tatsächlichen Geräteauflösung an
+- Erfolgreiche Übertragung mit Bestätigung im UI
 
 ### Fehlerkriterien
-- Komprimierung scheitert oder führt zu defekten Dateien
-- Datei bleibt zu groß (>2 MB)
-- Reihenfolge oder Zuordnung geht verloren
+- Kein Kamerazugriff oder abgebrochene Aufnahme
+- Fehlerhafte/defekte Ausgabedatei
+- Sichtbar unzureichende Qualität
+- Fehlende/inkonsistente Metadaten (Zeitstempel, Nutzer-ID)
+- Übertragungsfehler ohne saubere Rückmeldung
 
 ### Fallbacks
-- Nur temporäre Speicherung im localStorage
-- Bildgrößenbeschränkung
-- Manuelles Reduzieren mit `canvas.toBlob()`
+- Erneute Aufnahme bzw. erneuter Speicherversuch
+- Retry-Strategie bei Netzwerkfehlern
 
 ### Technologien
-- HTML5 <canvas> zur Reduktion und Konvertierung
-- `canvas.toDataURL()` / `canvas.toBlob()` mit Quality-Parameter
-- Speicherung in IndexedDB oder localStorage
-- Backend-Speicherung in SQLite mit Bildpfad
+- HTML5 <canvas>
+- Speicherung in localStorage
+- Backend-Speicherung in SupaBase
 
 ### Mengengerüst - Bilder
 
