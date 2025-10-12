@@ -1,7 +1,7 @@
 ## 1. Selfie-Erfassung, verlustfreie Bildspeicherung und dynamische Darstellung
 
 ### Beschreibung
-Es soll eine Aufnahme- und Speicherkette entstehen, die tägliche Selfies nutzergeführt erfasst, visuell bestätigt und anschließend in einer kompakten, verlustfrei gespeicherten Form ablegt. Die Bilddarstellung passt sich dynamisch an die tatsächliche Bildschirm- bzw. Aufnahmeauflösung des Endgeräts an. Für die dauerhafte Ablage werden die Aufnahmen auf eine einheitliche Zielauflösung gebracht und mit eindeutigen Metadaten (Zeitstempel, Nutzer-ID) versehen.
+Es soll eine Aufnahme- und Speicherkette entstehen, die tägliche Selfies nutzergeführt erfasst, visuell bestätigt und anschließend in einer kompakten, verlustfrei gespeicherten Form ablegt. Die Bilddarstellung passt sich dynamisch an die tatsächliche Bildschirm- bzw. Aufnahmeauflösung des Endgeräts an. Für die dauerhafte Ablage werden die Aufnahmen mit eindeutigen Metadaten (Zeitstempel, Nutzer-ID) versehen.
 
 ### Exit-Kriterien
 - Aufnahme, Vorschau und Bestätigung funktionieren durchgängig
