@@ -31,7 +31,7 @@ Es soll eine Aufnahme- und Speicherkette entstehen, die tägliche Selfies nutzer
 | Faktor                     | Annahme                        |
 |----------------------------|--------------------------------|
 | Bildformat                 | PNG                            |
-| Auflösung                  | 640 × 480 px (nach Skalierung) |
+| Auflösung                  | 640 × 480 px |
 | Komprimierung              | verlustfreie PNG-Kompression   |
 | Bildgröße nach Kompression | ca. 450-500 KB pro Bild        |
 | Selfies pro Nutzer/Tag     | 1                              |
