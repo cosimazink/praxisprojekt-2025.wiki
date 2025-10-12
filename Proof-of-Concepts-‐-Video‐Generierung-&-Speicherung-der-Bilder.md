@@ -31,14 +31,14 @@ Es soll eine Aufnahme- und Speicherkette entstehen, die tägliche Selfies nutzer
 | Faktor                     | Annahme                        |
 |----------------------------|--------------------------------|
 | Bildformat                 | PNG                            |
-| Auflösung                  | 640 × 480 px |
+| Auflösung                  | 640 × 480 px                   |
 | Komprimierung              | verlustfreie PNG-Kompression   |
 | Bildgröße nach Kompression | ca. 450-500 KB pro Bild        |
 | Selfies pro Nutzer/Tag     | 1                              |
 | Nutzeranzahl               | z. B. 100                      |
 | Zeitraum                   | 1 Jahr (365 Tage)              |
 
-Beim Speichern der Selfies wird jedes Bild vor dem Upload auf eine Auflösung von 640 × 480 Pixeln skaliert und als PNG mit verlustfreier Kompression gespeichert. Daraus ergibt sich ein durchschnittlicher Speicherbedarf von etwa 450-500 KB pro Bild. Bei einem Bild pro Tag und Nutzer entsteht bei 100 Nutzern ein jährlicher Speicherbedarf von rund 17,3 GB.
+Beim Speichern der Selfies wird jedes Bild als PNG mit verlustfreier Kompression gespeichert. Bei einer Speicherung der Aufnahmen in einer Auflösung von 640 x 480 Pixel, würde der durchschnittliche Speicherbedarf bei etwa 450-500 KB pro Bild liegen. Geht man von einem Bild pro Tag und Nutzer aus, entsteht bei 100 Nutzern ein jährlicher Speicherbedarf von rund 17,3 GB.
 
 ### Mengengerüst - Videos
 
