@@ -1,5 +1,6 @@
-## KW 32 
-- Wissenschaftliche Arbeit: Theoretischen Hintergrund formuliert
+## KW 32-42
+- Wissenschaftliche Arbeit
+- Deployment
 
 ## KW 31 
 - Feedback-Funktionalitäten in den Prototyp eingebunden 
