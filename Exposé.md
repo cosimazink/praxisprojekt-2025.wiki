@@ -77,20 +77,15 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Fertigstellung der wissenschaftlichen Arbeit
 
 ## Literatur
-### Motivation & Verhalten im digitalen Raum
 - **Jakob Nielsen: 10 Usability Heuristics for User Interface Design** <br>
 [10 Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) 
-- **Autonome Motivation in der User Experience:** Diese Studie untersucht, wie autonome Motivation die Nutzererfahrung beeinflusst und identifiziert fünf verschiedene Motivationsprofile im Technologiekonsum. <br>
-[arXiv](https://arxiv.org/abs/2410.12991?.com)
-- **Design zur Unterstützung des psychologischen Wohlbefindens:** Bietet 15 Heuristiken und 30 Designstrategien, um das psychologische Wohlbefinden der Nutzer in digitalen Anwendungen zu fördern, basierend auf über 30 Jahren psychologischer Forschung. <br>
-[arXiv](https://arxiv.org/abs/2109.09092?-com)
-
-### UX & Screendesign
-- **User Feedback in UI Design und UX:** Betont die Bedeutung von Nutzerfeedback im Designprozess und wie es effektiv gesammelt und integriert werden kann, um Benutzeroberflächen zu verbessern. <br>
-[Medium](https://medium.com/%40matthis.rousselle/user-feedback-in-ui-design-and-ux-459ac63557d2?.com)
-
-### Visuelles Feedback & Selbstwahrnehmung
-- **Positive Selbstwahrnehmung in sozialen Medien:** Diese Studie untersucht, wie positive psychologische Interventionen die Selbstwahrnehmung in sozialen Medien beeinflussen können. <br>
-[FOM Hochschule](https://forschung.fom.de/fileadmin/fom/forschung/iwp/Schriftenreihe/FOM-Forschung-iwp-Schriftenreihe-Band-19-Reinartz-Positive-Selbstwahrnehmung-in-sozialen-Medien-2024.pdf?.com)
-- **AI-gesteuerte Feedback-Schleifen in digitalen Technologien:** Analysiert die psychologischen Auswirkungen von Feedback-Mechanismen in digitalen Technologien auf das Verhalten und das Wohlbefinden der Nutzer. <br>
-[arXiv](https://arxiv.org/abs/2411.09706?.com)
+- **Auswirkung von Selbstbeobachtung auf Wohlbefinden** <br>
+[Self-Tracking im Alltag: Qualitative Aneignungsstudie zur Wechselwirkung zwischen Praktiken der digitalen Selbstvermessung und Körperselbstbild](https://doi.org/10.1007/978-3-658-41185-5)
+- **Studie zur Nutzung von Social Media** <br>
+[A focus on adolescent social media use and gaming in Europe, central Asia and Canada: Health Behaviour in School-aged Children international report from the 2021/2022 survey](https://iris.who.int/server/api/core/bitstreams/f787fae6-e564-477c-a0e6-d54f24b38f0b/content)
+- **Auswirkung von Fortschrittsanzeigen** <br>
+[The impact of progress indicators on task completion](https://doi.org/10.1016/j.intcom.2010.03.001)
+- **Webdesign** <br>
+[Webdesign: Interfacedesign - Screendesign - Mobiles Webdesign](https://doi.org/10.1007/978-3-662-53918-7)
+- **User Experience & Usability** <br>
+[Basiswissen Usability und User Experience](https://content-select.com/goto/9783960886297/33)
