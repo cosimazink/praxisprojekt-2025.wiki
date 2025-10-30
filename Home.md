@@ -1,5 +1,5 @@
 # Willkommen zum Projekt-Wiki
-Willkommen im Wiki der Web-Anwendung zur täglichen Selfie-Dokumentation! Dieses Projekt verfolgt das Ziel, Nutzer:innen eine einfache und motivierende Möglichkeit zu bieten, tägliche Selfies aufzunehmen und über eine visuelle Timeline festzuhalten. Nach einer definierten Anzahl an Bildern kann automatisch eine animierte Bildsequenz erstellt werden, die den persönlichen Wandel über Zeit sichtbar macht. In diesem Wiki findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der technischen Umsetzung der Anwendung.
+Willkommen im Wiki der Web-Anwendung zur täglichen Selfie-Dokumentation! Dieses Projekt verfolgt das Ziel, Nutzern eine einfache und motivierende Möglichkeit zu bieten, tägliche Selfies aufzunehmen und über eine visuelle Timeline festzuhalten. Nach einer definierten Anzahl an Bildern kann automatisch eine animierte Bildsequenz erstellt werden, die den persönlichen Wandel über Zeit sichtbar macht. In diesem Wiki findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der technischen Umsetzung der Anwendung.
 
 ## Inhalt
 1. [Übersicht des Wiki](#übersicht-des-wiki)
