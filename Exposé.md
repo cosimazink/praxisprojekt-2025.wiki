@@ -19,13 +19,12 @@ Die visuelle Selbstbeobachtung spielt in Zeiten zunehmender Digitalisierung und 
 Darüber hinaus greift das Projekt aktuelle technologische und gesellschaftliche Entwicklungen auf: Browserbasierte Bildaufnahme, automatisierte Videoerstellung und eine UX-orientierte Gestaltung sind Aspekte, die sowohl technisch als auch medienkulturell von hoher Relevanz sind. Das Thema verbindet somit individuelle Alltagspraktiken mit innovativer Webtechnologie und bietet Potenzial für weiterführende Anwendungen in Bereichen wie Mental Health, Lifestyle Tracking oder persönlichem Storytelling.
 
 ## Methodisches Vorgehen
-Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gliedert sich in folgende Phasen:
-- Theoretische Fundierung 
-- Erstellung erster UI-Konzepte & User Flows
-- Entwicklung von Proof of Concepts 
-- Gestaltung eines browserbasierten Prototyps
-- Implementierung konfigurierbarer Recap-Funktion
-- Reflexion des Projekts in einer begleitenden wissenschaftlichen Arbeit
+Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gliedert sich in folgende Phasen: <br>
+**Phasen:**
+- Theoretischer Hintergrund & Projektkontext erfassen
+- Technische Umsetzung der Proof of Concepts
+- Entwicklung des Prototyps 
+- Finalisierung des Projekts
 
 ## Erwartete Ergebnisse
 - Konzeption und prototypische Umsetzung einer Selfie-basierten Weblösung
@@ -33,10 +32,7 @@ Das Projekt wird iterativ und nutzerzentriert durchgeführt. Der Weg zum Ziel gl
 - Automatische Erstellung eines Videos mit frei wählbaren Parametern
 - Dokumentierte UX-Prinzipien und visuelle Gestaltungsentscheidungen
 
-- Prototyp einer interaktiven Web-Anwendung zur täglichen Selfie-Dokumentation
 - Funktionsmodul zur Browser-basierten Aufnahme, Verwaltung und Anzeige von Selfies
-- Komponente zur automatischen Erstellung animierter Bildsequenzen
-- Reminder-System zur Unterstützung täglicher Nutzung
 - Dokumentierte UI/UX-Gestaltungsprinzipien und Interaktionskonzepte
 - Technische und konzeptionelle Grundlage zur Erweiterung durch Backend-Funktionen im Rahmen der Bachelorarbeit
 
