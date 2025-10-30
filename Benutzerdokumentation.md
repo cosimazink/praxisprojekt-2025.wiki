@@ -12,7 +12,7 @@ Auf der Übersichtsseite erhalten Nutzer einen kompakten Überblick über alle b
 
 ## Rückblick-Videos erstellen
 
-Im Bereich zur Videogenerierung kann aus vorhandenen Selfies eines Monats ein Zeitraffervideo erzeugt werden. Der Nutzer wählt den gewünschten Monat aus, legt die gewünschte Bilddauer pro Foto und die Auflösung des Videos fest. Außerdem kann dieser noch entscheiden, ob Das Video mit Musik unterlegt werden soll. Nach Bestätigung werden die Bilder chronologisch sortiert und mit `FFmpeg` auf dem Server zu einem MP4-Video zusammengefügt. Das Ergebnis wird im Ordner `videos/` gespeichert und kann anschließend heruntergeladen werden oder in der Vorschau nach der Generierung oder über einen Link eingesehen werden. 
+Im Bereich zur Videogenerierung kann aus vorhandenen Selfies eines Monats ein Zeitraffervideo erzeugt werden. Der Nutzer wählt den gewünschten Monat aus, legt die gewünschte Bilddauer pro Foto und die Auflösung des Videos fest. Außerdem kann dieser noch entscheiden, ob dem Video Musik unterlegt werden soll. Nach Bestätigung werden die Bilder chronologisch sortiert und mit `FFmpeg` auf dem Server zu einem MP4-Video zusammengefügt. Das Ergebnis wird im Ordner `videos/` gespeichert und kann anschließend heruntergeladen werden oder in der Vorschau nach der Generierung oder über einen Link eingesehen werden. 
 
 ## Zeitraffervideos-Übersicht
 
