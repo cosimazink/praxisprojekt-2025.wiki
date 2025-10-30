@@ -126,28 +126,7 @@ Das Video erhält einen freigebbaren, optional zeitlich begrenzten Link.
 - Der Link ist fehlerhaft oder verweist auf keine Datei
 - Das Video muss heruntergeladen werden, statt es zu streamen
 
-## 7. Reminder-System
-
-### Herausforderung und Lösung:
-Nutzer:innen sollen täglich erinnert werden, ein Selfie aufzunehmen. Erinnerungen sollen per Mail verschickt werden.
-
-### Technologien:
-- Node.js
-- Nodemailer zum E-Mail-Versand (SMTP)
-- node-cron oder ein eigener Zeitplaner mit `setInterval`
-- Datenbank-Abfrage zur Ermittlung des Selfie-Status
-
-### Erfolgskriterien:
-- Erinnerung wird zur gewählten Zeit zuverlässig gesendet
-- Nutzer kann Reminder ein-/ausschalten
-- Keine Duplikate oder Ausfälle
-
-### Fehlerkriterien:
-- E-Mail wird nicht verschickt
-- Erinnerung kommt zu früh oder zu spät
-
-
-## 8. Speicherung der aufgenommenen Bilder
+## 7. Speicherung der aufgenommenen Bilder
 
 ### Herausforderung und Lösung:
 Aufgenommene Selfies müssen zuverlässig gespeichert und später für die Timeline, das Video und die Rückschau verarbeitet werden können. Dabei sollen sie dauerhaft, geordnet und sicher gespeichert werden – sowohl lokal während einer Session als auch serverseitig nach dem Upload.
